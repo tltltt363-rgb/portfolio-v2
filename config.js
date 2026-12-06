@@ -164,11 +164,11 @@ window.PORTFOLIO_CONFIG = {
   ],
 
   worksD: [  // 뽀잉눈 (link: 구경하기 버튼 주소, 비우면 버튼 없음)
-    { file: "boing-02.mp4", title: "", desc: "", link: "" },
-    { file: "boing-03.mp4", title: "", desc: "", link: "" },
-    { file: "boing-04.mp4", title: "", desc: "", link: "" },
-    { file: "boing-05.mp4", title: "", desc: "", link: "" },
-    { file: "boing-06.mp4", title: "", desc: "", link: "" },
+    { file: "boing-02.mp4", title: "1", desc: "", link: "" },
+    { file: "boing-03.mp4", title: "2", desc: "", link: "" },
+    { file: "boing-04.mp4", title: "3", desc: "", link: "" },
+    { file: "boing-05.mp4", title: "4", desc: "", link: "" },
+    { file: "boing-06.mp4", title: "5", desc: "", link: "" },
   ],
 
   /* ━━━━━━━━━━ 비포·애프터 ━━━━━━━━━━
