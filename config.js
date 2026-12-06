@@ -73,7 +73,7 @@ window.PORTFOLIO_CONFIG = {
   worksIntro: "작가의 작업물 포트폴리오 입니다",  // 작업물 제목 아래 한 줄 설명 (비우면 안 보여요)
 
   worksA: [  // 성형 (link: 구경하기 버튼 주소, 비우면 버튼 없음)
-    { file: "seonghyeong-43.webp", title: "", desc: "성형", link: "" },
+    { file: "seonghyeong-43.webp", title: "Mayo", desc: "성형", link: "" },
     { file: "seonghyeong-32.webp", title: "Chocolat", desc: "성형", link: "" },
     { file: "seonghyeong-02.webp", title: "Mayo", desc: "성형", link: "" },
     { file: "seonghyeong-03.webp", title: "Salt", desc: "성형", link: "" },
