@@ -118,7 +118,7 @@ window.PORTFOLIO_CONFIG = {
   ],
 
   worksB: [  // 페이셜 (link: 구경하기 버튼 주소, 비우면 버튼 없음)
-    { file: "facial-08.mp4", title: "페이셜", desc: "페이셜", link: "" },
+    { file: "facial-08.mp4", title: "Mayo", desc: "페이셜", link: "" },
     { file: "facial-01.mp4", title: "Milltina", desc: "페이셜", link: "" },
     { file: "facial-02.mp4", title: "Mayo", desc: "페이셜", link: "" },
     { file: "facial-03.mp4", title: "Milltina", desc: "페이셜", link: "" },
